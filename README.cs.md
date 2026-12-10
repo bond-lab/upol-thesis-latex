@@ -14,6 +14,7 @@ katedry: Katedru obecné lingvistiky (KOL) a Katedru asijských studií (KAS).
 | Disertační práce v angličtině | [`example-kol-phd.tex`](example-kol-phd.tex) | [`example-kol-phd.pdf`](example-kol-phd.pdf) |
 | Její autoreferát | [`example-kol-phd-autoreferat.tex`](example-kol-phd-autoreferat.tex) | [`example-kol-phd-autoreferat.pdf`](example-kol-phd-autoreferat.pdf) |
 | Bakalářská práce KAS v češtině s čínštinou a japonštinou | [`example-kas.tex`](example-kas.tex) | [`example-kas.pdf`](example-kas.pdf) |
+| Posudek bakalářské nebo diplomové práce (anglicky, hlavičkový papír KOL) | [`examiner-report.tex`](examiner-report.tex) | [`examiner-report.pdf`](examiner-report.pdf) |
 
 ## Soubory
 
@@ -25,6 +26,7 @@ katedry: Katedru obecné lingvistiky (KOL) a Katedru asijských studií (KAS).
 | `UP_logo_FF_stred_cerna_*.pdf` | oficiální loga FF z <https://vizual.upol.cz/> |
 | `acl_natbib.bst` | citační styl ACL pro `bib=acl` |
 | `upol-count.sh` | spočítá znaky textu |
+| `examiner-report.tex` | samostatný posudek bakalářské nebo diplomové práce; pro hlavičkový papír KAS změňte na začátku `\kol` na `\kas`. Vychází z wordového hlavičkového papíru KAS v `docs/` a třídu nepoužívá |
 | `Makefile` | sestaví práci včetně počtu znaků |
 | `docs/` | poznámky k pravidlům fakulty a kateder s odkazy na zdroje (anglicky) |
 
@@ -53,7 +55,7 @@ Zkopírujte soubory třídy k práci a spusťte:
 make DOC=prace           # LuaLaTeX, literatura, počet znaků, LuaLaTeX
 ```
 
-Samotné `make` sestaví všechny tři ukázky.
+Samotné `make` sestaví ukázky a posudek.
 
 **Bez `make`.** Ve složce s prací (zde `prace.tex`) spusťte tyto příkazy:
 

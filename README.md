@@ -15,6 +15,7 @@ Studies (KAS).
 | Dissertation in English | [`example-kol-phd.tex`](example-kol-phd.tex) | [`example-kol-phd.pdf`](example-kol-phd.pdf) |
 | Its autoreferát | [`example-kol-phd-autoreferat.tex`](example-kol-phd-autoreferat.tex) | [`example-kol-phd-autoreferat.pdf`](example-kol-phd-autoreferat.pdf) |
 | KAS bachelor's thesis in Czech, with Chinese and Japanese | [`example-kas.tex`](example-kas.tex) | [`example-kas.pdf`](example-kas.pdf) |
+| Examiner report for a BA or MA thesis (English, KOL letterhead) | [`examiner-report.tex`](examiner-report.tex) | [`examiner-report.pdf`](examiner-report.pdf) |
 
 ## Files
 
@@ -26,6 +27,7 @@ Studies (KAS).
 | `UP_logo_FF_stred_cerna_*.pdf` | official FF logos, from <https://vizual.upol.cz/> |
 | `acl_natbib.bst` | ACL bibliography style, for `bib=acl` |
 | `upol-count.sh` | counts the characters of the text |
+| `examiner-report.tex` | a stand-alone examiner report (posudek) for a BA or MA thesis; for the KAS letterhead, change `\kol` to `\kas` near the top. It is made from the KAS Word letterhead in `docs/` and does not use the class |
 | `Makefile` | builds a thesis, including the character count |
 | `docs/` | the research notes on the faculty and department rules, with sources |
 
@@ -55,7 +57,7 @@ Copy the class files next to your thesis and run:
 make DOC=thesis          # LuaLaTeX, bibliography, character count, LuaLaTeX
 ```
 
-`make` on its own builds the three examples.
+`make` on its own builds the examples and the examiner report.
 
 **Without `make`.** Run these commands in the folder with your thesis
 (here `thesis.tex`):
